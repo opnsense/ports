@@ -5,6 +5,77 @@ they are unavoidable.
 You should get into the habit of checking this file for changes each time
 you update your ports collection, before attempting any port upgrades.
 
+20261127:
+  AFFECTS: users of mail/mutt
+  AUTHOR: dereks@lifeofadishwasher.com
+
+  mail/mutt now depends on databases/lmdb for header cache for the HCACHE_LMDB.
+  See 0cea189105efe0 or pkg info --pkg-message lmdb database migration
+  otherwise mutt will auto recrate the cache.
+
+20261124:
+  AFFECTS: users of print/texlive-texmf
+  AUTHOR: jrm@FreeBSD.org
+
+  The Fandol Chinese fonts have been removed from print/texlive-texmf.
+
+  On FreeBSD, ctex (ctexart, ctexbook, etc.) uses Fandol unless a font set
+  is selected, and xeCJK falls back to Fandol when no CJK font is set.
+  XeLaTeX and LuaLaTeX users can install replacement fonts:
+
+    # pkg install noto-sc zh-arphicttf
+
+  and select them with \documentclass[fontset=ubuntu]{ctexart}, or set
+  fonts directly with \setCJKmainfont and related commands.  upLaTeX and
+  dvipdfmx users must configure CJK fonts manually.
+
+20261122:
+  AFFECTS: users of devel/gerrit
+  AUTHOR: delphij@FreeBSD.org
+
+  Gerrit 3.15 requires Java 25 and needs a schema migration and a
+  changes index rebuild.  If gerrit_java_home is set in rc.conf, point
+  it at a Java 25 runtime, then run:
+
+    # service gerrit stop
+    # su -m gerrit -c "/usr/local/openjdk25/bin/java -jar /usr/local/share/gerrit/gerrit.war init --batch -d /var/db/gerrit --no-auto-start"
+    # su -m gerrit -c "/usr/local/openjdk25/bin/java -jar /usr/local/share/gerrit/gerrit.war reindex --index changes -d /var/db/gerrit"
+    # service gerrit start
+
+  The rc.d script now keeps its pidfile in /var/run/gerrit.  A stale
+  /var/db/gerrit/logs/gerrit.pid from an earlier version can be removed.
+
+20261120:
+  AFFECTS: users of www/samdruckerserver and sysutils/samdruckerclientshell
+  AUTHOR: dvl@FreeBSD.org
+
+  SamDrucker 0.3.0 records every pkg repository a host uses, as with
+  pkgbase, and which repository each package came from. This changes
+  the database.
+
+  Upgrade the server first. After installing the new
+  www/samdruckerserver, back up the database, then run these scripts,
+  in this order, as the owner of the tables (replace samdrucker with
+  the name of your database):
+
+    # cd /usr/local/share/samdrucker/PostgreSQL
+    # psql samdrucker -f updates-2026.11.19.sql
+    # psql samdrucker -f procedures.sql
+
+  If you are upgrading from a release before 0.2.4, run
+  updates-2020.08.28.sql first.
+
+  Until this is done, check-ins from 0.3.0 clients are still accepted,
+  but their repositories are not recorded.
+
+  The 0.3.0 client, sysutils/samdruckerclientshell, now reports failed
+  check-ins on stderr and to syslog. To do this it needs the server's
+  reply, so it ignores any --output in CURL_OPTIONS in
+  /usr/local/etc/samdrucker/samdrucker.conf. You can remove
+  "--output /dev/null" from that file. The client now requires
+  /usr/libexec/flua, which is in the base system; on pkgbase hosts it
+  is in the FreeBSD-flua package.
+
 20261117:
   AFFECTS: users of editors/vscode
   AUTHOR: tagattie@FreeBSD.org
