@@ -137,7 +137,6 @@
     SUBDIR += kdenlive
     SUBDIR += kew
     SUBDIR += kf5-kmediaplayer
-    SUBDIR += kmplayer
     SUBDIR += kodi
     SUBDIR += kodi-addon-inputstream.adaptive
     SUBDIR += kodi-addon-peripheral.joystick
@@ -195,7 +194,6 @@
     SUBDIR += libva-utils
     SUBDIR += libva-vdpau-driver
     SUBDIR += libvdpau
-    SUBDIR += libvdpau-va-gl
     SUBDIR += libvlcpp
     SUBDIR += libvpl
     SUBDIR += libvpl-tools
@@ -269,7 +267,6 @@
     SUBDIR += obs-text-pthread
     SUBDIR += obs-waveform
     SUBDIR += obuparse
-    SUBDIR += oggvideotools
     SUBDIR += ogmtools
     SUBDIR += olive
     SUBDIR += omacut
@@ -305,6 +302,7 @@
     SUBDIR += pwcbsd
     SUBDIR += pwcview
     SUBDIR += py-av
+    SUBDIR += py-av18
     SUBDIR += py-cec
     SUBDIR += py-enzyme
     SUBDIR += py-gstreamer1
@@ -395,6 +393,7 @@
     SUBDIR += vcdgear
     SUBDIR += vcdimager
     SUBDIR += vdpauinfo
+    SUBDIR += vdr
     SUBDIR += vid.stab
     SUBDIR += video-trimmer
     SUBDIR += vlc

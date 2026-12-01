@@ -6,6 +6,9 @@ PKGNAMESUFFIX=	-qt5
 MAINTAINER=	kde@FreeBSD.org
 COMMENT=	KDE Wayland integration plugins for Qt 5 applications
 
+DEPRECATED=		Depends on unsupported Qt 5 and KF5
+EXPIRATION_DATE=	2026-12-31
+
 BUILD_DEPENDS=	wayland-protocols>=1.21:graphics/wayland-protocols
 LIB_DEPENDS=	libwayland-cursor.so:graphics/wayland \
 		libxkbcommon.so:x11/libxkbcommon

@@ -23,7 +23,6 @@
     SUBDIR += acados
     SUBDIR += afni
     SUBDIR += agrum
-    SUBDIR += aircraft-datcom
     SUBDIR += amrex
     SUBDIR += anari
     SUBDIR += antioch
@@ -193,7 +192,6 @@
     SUBDIR += meep
     SUBDIR += metaphysicl
     SUBDIR += mgis
-    SUBDIR += minc-tools
     SUBDIR += miss3d
     SUBDIR += mmdb2
     SUBDIR += mmg

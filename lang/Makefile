@@ -34,7 +34,6 @@
     SUBDIR += chez-scheme
     SUBDIR += chibi-scheme
     SUBDIR += chicken
-    SUBDIR += cim
     SUBDIR += cjs
     SUBDIR += cling
     SUBDIR += clips
@@ -152,10 +151,9 @@
     SUBDIR += hs-koka
     SUBDIR += hs-unlambda
     SUBDIR += huc
+    SUBDIR += idris2
     SUBDIR += inko
     SUBDIR += intercal
-    SUBDIR += io
-    SUBDIR += io-devel
     SUBDIR += itcl
     SUBDIR += itcl4
     SUBDIR += janet
@@ -202,7 +200,6 @@
     SUBDIR += mmix
     SUBDIR += mono
     SUBDIR += mono-basic
-    SUBDIR += mono5.10
     SUBDIR += mono5.20
     SUBDIR += mono6.8
     SUBDIR += mosh
@@ -392,6 +389,7 @@
     SUBDIR += tolua++
     SUBDIR += trealla-prolog
     SUBDIR += tuareg-mode.el
+    SUBDIR += typescript-devel
     SUBDIR += typescript-go
     SUBDIR += typstyle
     SUBDIR += ucc
@@ -407,7 +405,6 @@
     SUBDIR += ypsilon
     SUBDIR += zephir
     SUBDIR += zig
-    SUBDIR += zig014
     SUBDIR += zig015
     SUBDIR += zig016
 

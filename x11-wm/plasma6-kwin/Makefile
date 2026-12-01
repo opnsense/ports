@@ -8,7 +8,8 @@ MAINTAINER=	kde@FreeBSD.org
 BUILD_DEPENDS=	${LOCALBASE}/include/linux/input.h:devel/evdev-proto \
 		hwdata>0:misc/hwdata \
 		vulkan-headers>=0:graphics/vulkan-headers \
-		wayland-protocols>0:graphics/wayland-protocols
+		wayland-protocols>0:graphics/wayland-protocols \
+		Xwayland:x11-servers/xwayland
 LIB_DEPENDS=	libdisplay-info.so:sysutils/libdisplay-info \
 		libdrm.so:graphics/libdrm \
 		libepoxy.so:graphics/libepoxy \

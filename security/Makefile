@@ -195,7 +195,6 @@
     SUBDIR += go-tuf
     SUBDIR += gokart
     SUBDIR += gokey
-    SUBDIR += gonepass
     SUBDIR += gopass
     SUBDIR += gorilla
     SUBDIR += gosec
@@ -234,8 +233,6 @@
     SUBDIR += honeytrap
     SUBDIR += honggfuzz
     SUBDIR += horcrux
-    SUBDIR += howdy
-    SUBDIR += hpenc
     SUBDIR += hs-cryptol
     SUBDIR += hydra
     SUBDIR += hyperhotp
@@ -273,7 +270,6 @@
     SUBDIR += kf5-kdesu
     SUBDIR += kf6-kdesu
     SUBDIR += kgpg
-    SUBDIR += kickpass
     SUBDIR += klee
     SUBDIR += kleopatra
     SUBDIR += knock
@@ -464,7 +460,6 @@
     SUBDIR += openssl-pkcs11provider
     SUBDIR += openssl-unsafe
     SUBDIR += openssl30
-    SUBDIR += openssl36
     SUBDIR += openssl40
     SUBDIR += openssl41
     SUBDIR += openvas
@@ -769,7 +764,6 @@
     SUBDIR += pam-pgsql
     SUBDIR += pam_google_authenticator
     SUBDIR += pam_helper
-    SUBDIR += pam_howdy
     SUBDIR += pam_jail
     SUBDIR += pam_kde
     SUBDIR += pam_krb5
@@ -832,7 +826,6 @@
     SUBDIR += pecl-gnupg
     SUBDIR += pecl-krb5
     SUBDIR += pecl-libsodium
-    SUBDIR += pecl-mcrypt
     SUBDIR += pecl-pam
     SUBDIR += pecl-pkcs11
     SUBDIR += pecl-scrypt
@@ -844,6 +837,7 @@
     SUBDIR += pgpdump
     SUBDIR += pgpgpg
     SUBDIR += pgpin
+    SUBDIR += php-mcrypt
     SUBDIR += php82-filter
     SUBDIR += php82-sodium
     SUBDIR += php83-filter
@@ -1080,7 +1074,6 @@
     SUBDIR += py-python-jose
     SUBDIR += py-python-nmap
     SUBDIR += py-python-nss
-    SUBDIR += py-python-openid
     SUBDIR += py-python-pam
     SUBDIR += py-python-pkcs11
     SUBDIR += py-python-registry
@@ -1177,6 +1170,7 @@
     SUBDIR += rubygem-attr_encrypted3
     SUBDIR += rubygem-auth-sanitizer
     SUBDIR += rubygem-auth-sanitizer-gitlab
+    SUBDIR += rubygem-az-identity
     SUBDIR += rubygem-bcrypt
     SUBDIR += rubygem-bcrypt-ruby
     SUBDIR += rubygem-bcrypt_pbkdf
@@ -1215,6 +1209,7 @@
     SUBDIR += rubygem-googleauth
     SUBDIR += rubygem-googleauth-gitlab
     SUBDIR += rubygem-gpgme
+    SUBDIR += rubygem-gpgme-gitlab
     SUBDIR += rubygem-gpgr
     SUBDIR += rubygem-gssapi
     SUBDIR += rubygem-haiti-hash
@@ -1373,8 +1368,6 @@
     SUBDIR += softether5
     SUBDIR += softhsm2
     SUBDIR += sops
-    SUBDIR += spass
-    SUBDIR += spass-qt5
     SUBDIR += spectre-meltdown-checker
     SUBDIR += spm
     SUBDIR += sqlmap

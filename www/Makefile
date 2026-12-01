@@ -543,6 +543,7 @@
     SUBDIR += nginx-module-ajp
     SUBDIR += nginx-module-array-var
     SUBDIR += nginx-module-auth-digest
+    SUBDIR += nginx-module-auth-jwt
     SUBDIR += nginx-module-auth-krb5
     SUBDIR += nginx-module-auth-ldap
     SUBDIR += nginx-module-auth-pam
@@ -574,6 +575,8 @@
     SUBDIR += nginx-module-memc
     SUBDIR += nginx-module-modsecurity3
     SUBDIR += nginx-module-mogilefs
+    SUBDIR += nginx-module-naxsi
+    SUBDIR += nginx-module-nchan
     SUBDIR += nginx-module-ndk
     SUBDIR += nginx-module-njs
     SUBDIR += nginx-module-otel
@@ -587,6 +590,7 @@
     SUBDIR += nginx-module-rtmp
     SUBDIR += nginx-module-set-misc
     SUBDIR += nginx-module-sflow
+    SUBDIR += nginx-module-shibboleth
     SUBDIR += nginx-module-slowfs-cache
     SUBDIR += nginx-module-srcache
     SUBDIR += nginx-module-stream-limit-req
@@ -597,8 +601,10 @@
     SUBDIR += nginx-module-upload
     SUBDIR += nginx-module-upstream-check
     SUBDIR += nginx-module-vod
+    SUBDIR += nginx-module-vts
     SUBDIR += nginx-module-websockify
     SUBDIR += nginx-module-xss
+    SUBDIR += nginx-module-zip
     SUBDIR += nginx-module-zstd
     SUBDIR += nginx-naxsi
     SUBDIR += nginx-prometheus-exporter
@@ -1468,6 +1474,7 @@
     SUBDIR += p5-webservice-validator-css-w3c
     SUBDIR += p5-webservice-validator-html-w3c
     SUBDIR += pacparser
+    SUBDIR += paseo-web
     SUBDIR += payara
     SUBDIR += pear-HTML_AJAX
     SUBDIR += pear-HTML_TagCloud
@@ -1550,7 +1557,6 @@
     SUBDIR += php86-tidy
     SUBDIR += phpbb3
     SUBDIR += phpfpmtop
-    SUBDIR += phpgroupware
     SUBDIR += phpmyfaq
     SUBDIR += phprecipebook
     SUBDIR += phpsysinfo
@@ -1807,7 +1813,6 @@
     SUBDIR += py-djangoql
     SUBDIR += py-djangorestframework
     SUBDIR += py-djangorestframework-csv
-    SUBDIR += py-djangorestframework-filters
     SUBDIR += py-djangorestframework-guardian
     SUBDIR += py-djangorestframework-xml
     SUBDIR += py-djangosaml2
@@ -1852,7 +1857,6 @@
     SUBDIR += py-flask-migrate
     SUBDIR += py-flask-moment
     SUBDIR += py-flask-mongoengine
-    SUBDIR += py-flask-oauthlib
     SUBDIR += py-flask-peewee
     SUBDIR += py-flask-principal
     SUBDIR += py-flask-restful
@@ -2662,6 +2666,7 @@
     SUBDIR += s
     SUBDIR += sabredav
     SUBDIR += samdruckerserver
+    SUBDIR += samdruckerweb
     SUBDIR += sarg
     SUBDIR += sblg
     SUBDIR += scloader

@@ -5,8 +5,6 @@
     SUBDIR += adapta-gtk-theme
     SUBDIR += adwaita-icon-theme
     SUBDIR += adwaita-icon-theme-legacy
-    SUBDIR += adwaita-qt5
-    SUBDIR += adwaita-qt6
     SUBDIR += ant-dracula-theme
     SUBDIR += arc-gruvbox-theme
     SUBDIR += audacious-skins
@@ -164,7 +162,9 @@
     SUBDIR += qtcurve
     SUBDIR += qtcurve-gtk2
     SUBDIR += qtcurve-kf5
+    SUBDIR += qtcurve-kf6
     SUBDIR += qtcurve-qt5
+    SUBDIR += qtcurve-qt6
     SUBDIR += qtcurve-utils
     SUBDIR += sawfish-themes
     SUBDIR += sddm-freebsd-black-theme

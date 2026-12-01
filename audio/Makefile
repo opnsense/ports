@@ -31,7 +31,6 @@
     SUBDIR += aqualung
     SUBDIR += ardour
     SUBDIR += ario
-    SUBDIR += arss
     SUBDIR += artyfx-lv2
     SUBDIR += asmix
     SUBDIR += asmixer
@@ -87,7 +86,6 @@
     SUBDIR += chromaprint
     SUBDIR += cli-visualizer
     SUBDIR += cliamp
-    SUBDIR += clunk
     SUBDIR += cmt
     SUBDIR += cmus
     SUBDIR += codec2
@@ -220,7 +218,6 @@
     SUBDIR += gnome-music
     SUBDIR += gnome-podcasts
     SUBDIR += gnupod
-    SUBDIR += gnuspeechsa
     SUBDIR += gnustep-cdplayer
     SUBDIR += go-librespot
     SUBDIR += goattracker
@@ -280,7 +277,6 @@
     SUBDIR += guspat
     SUBDIR += gvolwheel
     SUBDIR += gxplugins-lv2
-    SUBDIR += harp
     SUBDIR += headsetcontrol
     SUBDIR += hexter
     SUBDIR += hpsjam
@@ -452,6 +448,7 @@
     SUBDIR += malint
     SUBDIR += mamba
     SUBDIR += maolan
+    SUBDIR += maolan-generate
     SUBDIR += maolan-plugins
     SUBDIR += mate-media
     SUBDIR += mclk-lv2
@@ -528,7 +525,6 @@
     SUBDIR += noson
     SUBDIR += noson-app
     SUBDIR += nyquist
-    SUBDIR += oaml
     SUBDIR += ocp
     SUBDIR += odin2-synthesizer
     SUBDIR += ogg2mp3
@@ -764,6 +760,7 @@
     SUBDIR += sonivox
     SUBDIR += sonivox-eas
     SUBDIR += sorcer-lv2
+    SUBDIR += sound-firmware-cirrus
     SUBDIR += sound-juicer
     SUBDIR += soundgrab
     SUBDIR += soundtouch

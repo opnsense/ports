@@ -371,7 +371,6 @@
     SUBDIR += kibana93
     SUBDIR += kibana94
     SUBDIR += kibana95
-    SUBDIR += kiss-templates
     SUBDIR += kmfl-european-latin
     SUBDIR += kmfl-khmer
     SUBDIR += kmfl-sil-ezra
@@ -414,7 +413,6 @@
     SUBDIR += libixion
     SUBDIR += libjcat
     SUBDIR += libkmfl
-    SUBDIR += libkolabxml
     SUBDIR += libkomparediff2
     SUBDIR += liblrdf
     SUBDIR += libmrss
@@ -481,6 +479,8 @@
     SUBDIR += lucene9
     SUBDIR += luceneplusplus
     SUBDIR += lv-aspell
+    SUBDIR += lv-hunspell
+    SUBDIR += lv-hyphen
     SUBDIR += makefaq
     SUBDIR += makepatch
     SUBDIR += man2html
@@ -496,6 +496,7 @@
     SUBDIR += mathml-xsd
     SUBDIR += md2roff
     SUBDIR += md4c
+    SUBDIR += md4qt
     SUBDIR += mdbook
     SUBDIR += mdbook-linkcheck
     SUBDIR += mdbook-mermaid
@@ -552,9 +553,6 @@
     SUBDIR += opensearch-dashboards
     SUBDIR += opensearch-dashboards219
     SUBDIR += opensearch13
-    SUBDIR += opensearch210
-    SUBDIR += opensearch213
-    SUBDIR += opensearch216
     SUBDIR += opensearch219
     SUBDIR += opensp
     SUBDIR += openvanilla-framework
@@ -1576,7 +1574,6 @@
     SUBDIR += py-mkdocs-nature
     SUBDIR += py-mkdocs-redirects
     SUBDIR += py-mkdocs-rss-plugin
-    SUBDIR += py-mkdocs-simple-hooks
     SUBDIR += py-mkdocstrings
     SUBDIR += py-mkdocstrings-crystal
     SUBDIR += py-mkdocstrings-python

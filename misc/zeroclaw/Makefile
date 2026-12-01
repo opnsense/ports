@@ -1,6 +1,6 @@
 PORTNAME=	zeroclaw
 DISTVERSIONPREFIX=	v
-DISTVERSION=	0.8.5
+DISTVERSION=	0.9.0
 CATEGORIES=	misc
 
 MAINTAINER=	jperlow@gmail.com
@@ -11,6 +11,9 @@ LICENSE=	APACHE20 MIT
 LICENSE_COMB=	dual
 LICENSE_FILE_APACHE20=	${WRKSRC}/LICENSE-APACHE
 LICENSE_FILE_MIT=	${WRKSRC}/LICENSE-MIT
+
+NOT_FOR_ARCHS=		armv6 armv7 i386 powerpc
+NOT_FOR_ARCHS_REASON=	64-bit only: the release build exceeds 32-bit rustc address space
 
 USES=		cargo
 USE_GITHUB=	yes

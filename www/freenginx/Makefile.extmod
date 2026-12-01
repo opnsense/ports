@@ -163,7 +163,8 @@ HTTP_NOTICE_EXTRA_PATCHES=	${PATCHDIR}/extra-patch-ngx_http_notice_module.c \
 				${PATCHDIR}/extra-patch-nginx-notice-config
 HTTP_NOTICE_VARS=		DSO_EXTMODS+=notice
 
-HTTP_PUSH_GH_TUPLE=		slact:nchan:v1.3.6:push
+HTTP_PUSH_BUILD_DEPENDS=	nginx-module-nchan>0:www/nginx-module-nchan
+WRKSRC_push=			${WRKDIR}/nchan
 HTTP_PUSH_VARS=			DSO_EXTMODS+=push
 
 HTTP_PUSH_STREAM_BUILD_DEPENDS=	nginx-module-push-stream>0:www/nginx-module-push-stream
@@ -212,9 +213,9 @@ HTTP_VIDEO_THUMBEXTRACTOR_GH_TUPLE=	wandenberg:nginx-video-thumbextractor-module
 HTTP_VIDEO_THUMBEXTRACTOR_VARS=		DSO_EXTMODS+=vte
 HTTP_VIDEO_THUMBEXTRACTOR_EXTRA_PATCHES=${PATCHDIR}/extra-patch-nginx-thumbextractor-module-config
 
-HTTP_ZIP_GH_TUPLE=	evanmiller:mod_zip:a9f9afa:mod_zip
+HTTP_ZIP_BUILD_DEPENDS=	nginx-module-zip>0:www/nginx-module-zip
+WRKSRC_mod_zip=		${WRKDIR}/nginx-module-zip
 HTTP_ZIP_VARS=		DSO_EXTMODS+=mod_zip
-HTTP_ZIP_EXTRA_PATCHES=	${PATCHDIR}/extra-patch-mod_zip
 
 ICONV_IMPLIES=		DEVEL_KIT
 ICONV_USES=		iconv
@@ -263,12 +264,11 @@ MODSECURITY3_BUILD_DEPENDS=	nginx-module-modsecurity3>0:www/nginx-module-modsecu
 WRKSRC_modsecurity3=		${WRKDIR}/ModSecurity-nginx
 MODSECURITY3_VARS=		DSO_EXTMODS+=modsecurity3
 
-NAXSI_NGINX_VER=	1.6
-NAXSI_GH_TUPLE=		wargio:naxsi:${NAXSI_NGINX_VER}:naxsi \
-			libinjection:libinjection:4aa3894:libinjection
+NAXSI_LIB_DEPENDS=	libinjection.so:devel/libinjection
+NAXSI_USES=		pkgconfig
+NAXSI_BUILD_DEPENDS=	nginx-module-naxsi>0:www/nginx-module-naxsi
+WRKSRC_naxsi=		${WRKDIR}/naxsi
 NAXSI_VARS=		DSO_EXTMODS+=naxsi NAXSI_SUBDIR=/naxsi_src
-NAXSI_EXTRA_PATCHES=	${PATCHDIR}/extra-patch-naxsi-libinjection__sqli_c \
-			${PATCHDIR}/extra-patch-naxsi_config
 
 NJS_BUILD_DEPENDS=	nginx-module-njs>=1.0.1:www/nginx-module-njs
 WRKSRC_njs=		${WRKDIR}/njs
@@ -340,7 +340,8 @@ SFLOW_BUILD_DEPENDS=	nginx-module-sflow>0:www/nginx-module-sflow
 WRKSRC_sflow=		${WRKDIR}/nginx-sflow-module
 SFLOW_VARS=		DSO_EXTMODS+=sflow
 
-SHIBBOLETH_GH_TUPLE=	nginx-shib:nginx-http-shibboleth:be12df5:shibboleth
+SHIBBOLETH_BUILD_DEPENDS=	nginx-module-shibboleth>0:www/nginx-module-shibboleth
+WRKSRC_shibboleth=	${WRKDIR}/nginx-module-shibboleth
 SHIBBOLETH_VARS=	DSO_EXTMODS+=shibboleth
 
 SLOWFS_CACHE_BUILD_DEPENDS=	nginx-module-slowfs-cache>0:www/nginx-module-slowfs-cache
@@ -372,7 +373,8 @@ VOD_BUILD_DEPENDS=	nginx-module-vod>0:www/nginx-module-vod
 WRKSRC_vod=		${WRKDIR}/nginx-vod-module
 VOD_VARS=		DSO_EXTMODS+=vod
 
-VTS_GH_TUPLE=		vozlt:nginx-module-vts:bf64dbf:vts
+VTS_BUILD_DEPENDS=	nginx-module-vts>0:www/nginx-module-vts
+WRKSRC_vts=		${WRKDIR}/nginx-module-vts
 VTS_VARS=		DSO_EXTMODS+=vts
 
 XSS_BUILD_DEPENDS=	nginx-module-xss>0:www/nginx-module-xss

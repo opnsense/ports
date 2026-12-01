@@ -1,5 +1,6 @@
 PORTNAME=	chrome
 PORTVERSION=	${CHROME_VER}
+PORTREVISION=	1
 CATEGORIES=	www linux
 MASTER_SITES=	https://dl.google.com/linux/chrome/rpm/stable/%SUBDIR%/:DEFAULT,aarch64,amd64
 MASTER_SITE_SUBDIR+=	aarch64/:DEFAULT,aarch64 \
@@ -44,7 +45,7 @@ EXTRACT_AFTER_ARGS=	| ${TAR} --no-same-owner --no-same-permissions -xf -
 
 REINPLACE_ARGS=	-i ""
 
-CHROME_VER?=	157.0.8103.78
+CHROME_VER?=	158.0.8127.36
 CHROME_BUILD?=	1
 
 DATADIR=	${PREFIX}/share/${PORTNAME}

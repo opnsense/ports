@@ -1,6 +1,7 @@
 PORTNAME=	grist-core
-PORTVERSION=	1.7.22
+PORTVERSION=	1.7.23
 DISTVERSIONPREFIX=	v
+PORTREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	LOCAL/mfechner/${PORTNAME}/:yarncache
 DISTFILES=	${PORTNAME}-yarn-offline-cache-${DISTVERSION}${EXTRACT_SUFX}:yarncache
@@ -9,7 +10,7 @@ MAINTAINER=	mfechner@FreeBSD.org
 COMMENT=	Modern relational spreadsheet running in browser, Community Edition
 WWW=		https://github.com/gristlabs/grist-core
 
-LICENSE=	APACHE20
+LICENSE=	Apache-2.0
 LICENSE_FILE=	${WRKSRC}/LICENSE.txt
 
 ONLY_FOR_ARCHS=	amd64
@@ -22,7 +23,9 @@ BUILD_DEPENDS=	${MY_DEPENDS} \
 RUN_DEPENDS=	${MY_DEPENDS} \
 		${PYTHON_PKGNAMEPREFIX}pip>=22.2.2:devel/py-pip@${PY_FLAVOR}
 
-USES=		compiler:c++17-lang gmake nodejs python shebangfix
+USES=		compiler:c++17-lang cpe gmake nodejs python shebangfix
+
+CPE_VENDOR=	getgrist
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	gristlabs

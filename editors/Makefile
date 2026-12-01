@@ -294,6 +294,7 @@
     SUBDIR += tweak
     SUBDIR += uemacs
     SUBDIR += uhex
+    SUBDIR += undo-tree
     SUBDIR += uzap
     SUBDIR += ved
     SUBDIR += vertico.el
@@ -311,6 +312,7 @@
     SUBDIR += xcoral
     SUBDIR += xed
     SUBDIR += xmlcopyeditor
+    SUBDIR += xnedit
     SUBDIR += xvile
     SUBDIR += yudit
     SUBDIR += zed

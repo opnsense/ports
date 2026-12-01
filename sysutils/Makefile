@@ -107,7 +107,6 @@
     SUBDIR += bareos24-client
     SUBDIR += bareos24-server
     SUBDIR += bareos24-traymonitor
-    SUBDIR += barrier
     SUBDIR += bashtop
     SUBDIR += bastille
     SUBDIR += batmon
@@ -300,6 +299,7 @@
     SUBDIR += devstat
     SUBDIR += devtui
     SUBDIR += dfc
+    SUBDIR += dfs
     SUBDIR += di
     SUBDIR += diffoci
     SUBDIR += digdag
@@ -384,7 +384,6 @@
     SUBDIR += evhz
     SUBDIR += evisum
     SUBDIR += evtviewer
-    SUBDIR += exa
     SUBDIR += extipl
     SUBDIR += extrace-freebsd
     SUBDIR += eza
@@ -435,7 +434,6 @@
     SUBDIR += fpart
     SUBDIR += framework-system
     SUBDIR += framework-tool-tui
-    SUBDIR += frand
     SUBDIR += freebsd-bsdlabel
     SUBDIR += freebsd-fdisk
     SUBDIR += freebsd-rustdate
@@ -665,6 +663,7 @@
     SUBDIR += leaf
     SUBDIR += leaves
     SUBDIR += ledit
+    SUBDIR += legion
     SUBDIR += less
     SUBDIR += lfm
     SUBDIR += libcdio
@@ -680,7 +679,6 @@
     SUBDIR += libmbus
     SUBDIR += libptytty
     SUBDIR += libsunacl
-    SUBDIR += libsysstat
     SUBDIR += libsysstat-qt6
     SUBDIR += libtpms
     SUBDIR += libtree
@@ -734,7 +732,6 @@
     SUBDIR += lxqt-policykit
     SUBDIR += lxqt-powermanagement
     SUBDIR += lxqt-qt6plugin
-    SUBDIR += lxqt-qtplugin
     SUBDIR += lxsplit
     SUBDIR += lxtask
     SUBDIR += lxterminal
@@ -1313,6 +1310,7 @@
     SUBDIR += rubygem-ohai-gitlab
     SUBDIR += rubygem-ohai18
     SUBDIR += rubygem-openbolt
+    SUBDIR += rubygem-openbolt9
     SUBDIR += rubygem-openfact
     SUBDIR += rubygem-openvoxserver-ca
     SUBDIR += rubygem-parallel
@@ -1417,6 +1415,7 @@
     SUBDIR += signon-plugin-oauth2
     SUBDIR += signon-ui
     SUBDIR += signond
+    SUBDIR += sigu
     SUBDIR += simplesnap
     SUBDIR += sispmctl
     SUBDIR += skopeo
@@ -1525,6 +1524,7 @@
     SUBDIR += treemd
     SUBDIR += treetop
     SUBDIR += triton
+    SUBDIR += truenas-mcp
     SUBDIR += trueos-libqt5
     SUBDIR += try-rs
     SUBDIR += ts
@@ -1532,6 +1532,7 @@
     SUBDIR += ttyd
     SUBDIR += ttyload
     SUBDIR += tuckr
+    SUBDIR += tuios
     SUBDIR += tuptime
     SUBDIR += turbostat
     SUBDIR += tvterm
@@ -1748,7 +1749,6 @@
     SUBDIR += yazi
     SUBDIR += ytop
     SUBDIR += z
-    SUBDIR += zbackup
     SUBDIR += zeitgeist
     SUBDIR += zellij
     SUBDIR += zelta

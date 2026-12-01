@@ -1,16 +1,14 @@
 PORTNAME=	rekor
 DISTVERSIONPREFIX=	v
-DISTVERSION=	1.6.1
+DISTVERSION=	1.6.4
 CATEGORIES=	security
 
 MAINTAINER=	bofh@FreeBSD.org
 COMMENT=	Software Supply Chain Transparency Log ${${FLAVOR}_COMMENT}
 WWW=		https://www.sigstore.dev/
 
-LICENSE=	Apache-2.0 MIT
-LICENSE_COMB=	multi
-LICENSE_FILE_Apache-2.0=	${WRKSRC}/LICENSE
-LICENSE_FILE_MIT=		${WRKSRC}/vendor/github.com/go-openapi/runtime/middleware/denco/LICENSE
+LICENSE=	Apache-2.0
+LICENSE_FILE=	${WRKSRC}/LICENSE
 
 FLAVORS=	client server
 FLAVOR?=	${FLAVORS:[1]}
@@ -47,7 +45,7 @@ USERS=		${PORTNAME}
 GROUPS=		${PORTNAME}
 .endif
 
-GIT_HASH=	0baa39712ffa627b70756ea555193ec84bea4507
+GIT_HASH=	b8a16476cfba19a2838f237ab4f7be0637bb6175
 
 .include <bsd.port.pre.mk>
 

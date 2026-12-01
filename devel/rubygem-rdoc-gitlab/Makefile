@@ -1,5 +1,6 @@
 PORTNAME=	rdoc
 PORTVERSION=	8.1.0
+PORTREVISION=	1
 CATEGORIES=	devel rubygems
 MASTER_SITES=	RG
 PKGNAMESUFFIX=	-gitlab
@@ -9,9 +10,9 @@ COMMENT=	RDoc produces HTML and command-line documentation for Ruby projects
 WWW=		https://ruby.github.io/rdoc/ \
 		https://github.com/ruby/rdoc
 
-LICENSE=	GPLv2 RUBY
+LICENSE=	GPL-2.0-only Ruby
 LICENSE_COMB=	dual
-LICENSE_FILE_RUBY=	${WRKSRC}/LICENSE.rdoc
+LICENSE_FILE_Ruby=	${WRKSRC}/LICENSE.rdoc
 
 RUN_DEPENDS=	rubygem-erb-gitlab>=0:devel/rubygem-erb-gitlab \
 		rubygem-prism>=1.6.0:textproc/rubygem-prism \
