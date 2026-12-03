@@ -137,6 +137,7 @@
     SUBDIR += rvvm
     SUBDIR += rvvm-devel
     SUBDIR += sameboy
+    SUBDIR += shadps4
     SUBDIR += simh
     SUBDIR += simh-hp2100
     SUBDIR += simh-hp3000
@@ -179,6 +180,7 @@
     SUBDIR += virtualbox-ose-kmod-legacy
     SUBDIR += virtualbox-ose-legacy
     SUBDIR += visualboyadvance-m
+    SUBDIR += vita3k
     SUBDIR += vmips
     SUBDIR += vmsbackup
     SUBDIR += vmw

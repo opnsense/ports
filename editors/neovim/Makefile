@@ -1,6 +1,6 @@
 PORTNAME=	neovim
 DISTVERSIONPREFIX=	v
-DISTVERSION=	0.12.6
+DISTVERSION=	0.12.7
 PORTREVISION=	1
 CATEGORIES=	editors
 
@@ -24,16 +24,15 @@ RUN_DEPENDS=	${LUA_REFMODLIBDIR}/bit.so:devel/lua-bitop@${LUA_FLAVOR} \
 TEST_DEPENDS=	gmake:devel/gmake \
 		git:devel/git@tiny
 
-USES=		cmake cpe gettext iconv lua:51,build luajit \
-		pathfix pkgconfig
+USES=		cmake cpe iconv lua:51,build luajit pathfix pkgconfig
 
 USE_GITHUB=	yes
 GH_TUPLE=	tree-sitter:tree-sitter-c:v0.24.2:treesitter_c \
 		tree-sitter-grammars:tree-sitter-lua:v0.5.0:treesitter_lua \
-		tree-sitter-grammars:tree-sitter-markdown:v0.5.3:treesitter_markdown \
+		tree-sitter-grammars:tree-sitter-markdown:v0.5.4:treesitter_markdown \
 		tree-sitter-grammars:tree-sitter-query:v0.8.0:treesitter_query \
 		tree-sitter-grammars:tree-sitter-vim:v0.8.1:treesitter_vim \
-		neovim:tree-sitter-vimdoc:v4.1.0:treesitter_vimdoc
+		neovim:tree-sitter-vimdoc:v4.3.0:treesitter_vimdoc
 
 CMAKE_ARGS=	-DCMAKE_INSTALL_MANDIR:PATH="${PREFIX}/share/man" \
 		-DCMAKE_LIBRARY_PATH:PATH="${LOCALBASE}/lib/lua/${LUA_VER}" \
@@ -50,7 +49,8 @@ OPTIONS_SUB=	yes
 
 PYNVIM_DESC=	Enable support for plugins written in python
 
-NLS_CMAKE_BOOL=		ENABLE_LIBINTL ENABLE_TRANSLATIONS
+NLS_USES=	gettext
+NLS_CMAKE_BOOL=	ENABLE_LIBINTL ENABLE_TRANSLATIONS
 
 PYNVIM_RUN_DEPENDS=	${PYTHON_PKGNAMEPREFIX}pynvim>=0.3.0:editors/py-pynvim@${PY_FLAVOR}
 PYNVIM_USES=		python:run

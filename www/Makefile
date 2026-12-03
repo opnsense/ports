@@ -159,6 +159,7 @@
     SUBDIR += dolibarr20
     SUBDIR += dolibarr21
     SUBDIR += dolibarr22
+    SUBDIR += dolibarr23
     SUBDIR += domoticz
     SUBDIR += domoticz-devel
     SUBDIR += dooble
@@ -593,6 +594,7 @@
     SUBDIR += nginx-module-shibboleth
     SUBDIR += nginx-module-slowfs-cache
     SUBDIR += nginx-module-srcache
+    SUBDIR += nginx-module-sticky
     SUBDIR += nginx-module-stream-limit-req
     SUBDIR += nginx-module-sts
     SUBDIR += nginx-module-subs-filter
@@ -2041,7 +2043,6 @@
     SUBDIR += py-quilt3
     SUBDIR += py-random-user-agent
     SUBDIR += py-readability-lxml
-    SUBDIR += py-recaptcha
     SUBDIR += py-requests
     SUBDIR += py-requests-aws4auth
     SUBDIR += py-requests-cache
