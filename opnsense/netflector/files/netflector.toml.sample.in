@@ -26,8 +26,9 @@
 #ssdp = true                        # UPnP, DLNA
 #wsd = true                         # WS-Discovery: ONVIF cameras, Windows printers
 #
-# dial layers onto ssdp rather than standing alone, and DIAL is IPv4-only.
+# dial layers onto ssdp and wsd_proxy onto wsd. Both work over IPv4 only.
 #dial = true                        # cast-to-TV app launch
+#wsd_proxy = true                   # Samba and Windows hosts in Windows Explorer
 #
 #wol_ports = [7, 9]                 # only with wol
 #address_family = "default"         # default, dual, ipv4, or ipv6
