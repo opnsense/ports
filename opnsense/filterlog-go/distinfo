@@ -1,5 +1,5 @@
-TIMESTAMP = 1794695111
-SHA256 (go/opnsense_filterlog-go/opnsense-filterlog-v0.14.0/v0.14.0.mod) = 1cbc5f45324adbbd881943618ca4c75c24f6584479722440ddbfc37b1c652aca
-SIZE (go/opnsense_filterlog-go/opnsense-filterlog-v0.14.0/v0.14.0.mod) = 1726
-SHA256 (go/opnsense_filterlog-go/opnsense-filterlog-v0.14.0/v0.14.0.zip) = 6ef51c804f35c12197896a00ff7f0792d86c968b30350a435d0a21f71a098e9a
-SIZE (go/opnsense_filterlog-go/opnsense-filterlog-v0.14.0/v0.14.0.zip) = 5453764
+TIMESTAMP = 1795977405
+SHA256 (go/opnsense_filterlog-go/opnsense-filterlog-v1.0.0/v1.0.0.mod) = 47ba4da9a58a372fbb71744d1b3d0be3b98e1cf37cc61a129272c6e39f109918
+SIZE (go/opnsense_filterlog-go/opnsense-filterlog-v1.0.0/v1.0.0.mod) = 1581
+SHA256 (go/opnsense_filterlog-go/opnsense-filterlog-v1.0.0/v1.0.0.zip) = 12f3c88853250b08d77ec3d466eb444ac514f52e9633a35240c880f87701586e
+SIZE (go/opnsense_filterlog-go/opnsense-filterlog-v1.0.0/v1.0.0.zip) = 6311856
