@@ -1,4 +1,4 @@
-TIMESTAMP = 1796057218
+TIMESTAMP = 1796720514
 SHA256 (rust/crates/aho-corasick-1.1.4.crate) = ddd31a130427c27518df266943a5308ed92d4b226cc639f5a8f1002816174301
 SIZE (rust/crates/aho-corasick-1.1.4.crate) = 184015
 SHA256 (rust/crates/anstream-1.0.0.crate) = 824a212faf96e9acacdbd09febd34438f8f711fb84e09a8916013cd7815ca28d
@@ -193,5 +193,5 @@ SHA256 (rust/crates/windows_x86_64_gnu-0.36.1.crate) = 4dcd171b8776c41b97521e5da
 SIZE (rust/crates/windows_x86_64_gnu-0.36.1.crate) = 790934
 SHA256 (rust/crates/windows_x86_64_msvc-0.36.1.crate) = c811ca4a8c853ef420abd8592ba53ddbbac90410fab6903b3e79972a631f7680
 SIZE (rust/crates/windows_x86_64_msvc-0.36.1.crate) = 661999
-SHA256 (opnsense-hostwatch-1.0.14_GH0.tar.gz) = 7b42d5f629727929be246fe135110cb8f0544531cbafee69816c11e223fb1094
-SIZE (opnsense-hostwatch-1.0.14_GH0.tar.gz) = 20350
+SHA256 (opnsense-hostwatch-1.0.15_GH0.tar.gz) = 106e3b9c44b91a1e4d46657533706aad1fedd30120eb49efdf6bf4fdec01e30d
+SIZE (opnsense-hostwatch-1.0.15_GH0.tar.gz) = 20364
