@@ -30,5 +30,9 @@
 #dial = true                        # cast-to-TV app launch
 #wsd_proxy = true                   # Samba and Windows hosts in Windows Explorer
 #
+# Relay SSDP from the device's own address, for apps that ignore LOCATION (Roku).
+# Windows drops SSDP from other subnets: leave it off where Windows clients listen.
+#ssdp_keep_source = true            # only with ssdp
+#
 #wol_ports = [7, 9]                 # only with wol
 #address_family = "default"         # default, dual, ipv4, or ipv6

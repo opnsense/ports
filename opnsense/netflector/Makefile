@@ -1,6 +1,6 @@
 PORTNAME=	netflector
 DISTVERSIONPREFIX=	v
-DISTVERSION=	0.18.0
+DISTVERSION=	0.18.1
 CATEGORIES=	net
 
 MAINTAINER=	sergii@bogomolov.io
@@ -24,9 +24,9 @@ CARGO_CRATES=	equivalent-1.0.2 \
 		log-0.4.35 \
 		proc-macro2-1.0.106 \
 		quote-1.0.45 \
-		serde-1.0.229 \
-		serde_core-1.0.229 \
-		serde_derive-1.0.229 \
+		serde-1.0.230 \
+		serde_core-1.0.230 \
+		serde_derive-1.0.230 \
 		serde_spanned-1.1.3 \
 		syn-3.0.0 \
 		thiserror-2.0.21 \
