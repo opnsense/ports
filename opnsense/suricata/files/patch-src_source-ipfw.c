@@ -1,7 +1,7 @@
---- src/source-ipfw.c.orig	2026-10-28 21:51:11 UTC
+--- src/source-ipfw.c.orig	2026-12-15 07:26:41 UTC
 +++ src/source-ipfw.c
-@@ -360,6 +360,21 @@ TmEcode ReceiveIPFWThreadInit(ThreadVars *tv, const vo
-         SCReturnInt(TM_ECODE_FAILED);
+@@ -583,6 +583,21 @@ TmEcode ReceiveIPFWThreadInit(ThreadVars *tv, const vo
+         (void)IPFWSetRecvBuffer(nq, ntv->ipfw_index, ipfw_buffer_size);
      }
  
 +    /* go with a fixed 512kb receive buffer for production for now */
@@ -19,21 +19,6 @@
 +    }
 +#endif
 +
-     nq->ipfw_sinlen=sizeof(nq->ipfw_sin);
-     memset(&nq->ipfw_sin, 0, nq->ipfw_sinlen);
-     nq->ipfw_sin.sin_family = PF_INET;
-@@ -570,6 +585,14 @@ TmEcode IPFWSetVerdict(ThreadVars *tv, IPFWThreadVars 
-                     SCReturnInt(TM_ECODE_FAILED);
-                 case EHOSTDOWN:
-                 case ENETDOWN:
-+#ifdef PF_DIVERT
-+                case EACCES:
-+                case EADDRNOTAVAIL:
-+                case EHOSTUNREACH:
-+                case EINVAL:
-+                case ENETUNREACH:
-+                case ENOBUFS:
-+#endif
-                     break;
-             }
-         }
+     memset(&sin, 0, sizeof(sin));
+     sin.sin_family = PF_INET;
+     sin.sin_addr.s_addr = INADDR_ANY;
