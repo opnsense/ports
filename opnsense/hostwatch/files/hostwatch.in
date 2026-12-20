@@ -24,6 +24,7 @@
 name="hostwatch"
 rcvar=hostwatch_enable
 
+start_precmd="hostwatch_prestart"
 load_rc_config ${name}
 
 hostwatch_enable=${hostwatch_enable:-"NO"}
@@ -33,7 +34,6 @@ hostwatch_database=${hostwatch_database:-"/var/db/hostwatch"}
 
 # do not accept these as user input
 command="%%PREFIX%%/bin/hostwatch"
-start_precmd="hostwatch_prestart"
 pidfile=${hostwatch_pidfile}
 hostwatch_chuser="%%USER%%"
 hostwatch_chgroup="%%GROUP%%"
