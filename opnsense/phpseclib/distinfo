@@ -1,5 +1,5 @@
-TIMESTAMP = 1793619178
-SHA256 (phpseclib-phpseclib-3.0.58_GH0.tar.gz) = 3d3f2c29f87434178ff56782d608cbf9a93d0e03552dd53dc24c52cf6d49e012
-SIZE (phpseclib-phpseclib-3.0.58_GH0.tar.gz) = 400788
+TIMESTAMP = 1797860528
+SHA256 (phpseclib-phpseclib-3.0.60_GH0.tar.gz) = 4e81873f68d67525a5470f45cc81496b0a8c162b45ccb5babd7bcbfdd4dbe7f1
+SIZE (phpseclib-phpseclib-3.0.60_GH0.tar.gz) = 412300
 SHA256 (paragonie-constant_time_encoding-v2.6.3_GH0.tar.gz) = 62a8f7ca5ddea243551062b02a7485ff0253619c4487d2404a429bc48cd6dc1e
 SIZE (paragonie-constant_time_encoding-v2.6.3_GH0.tar.gz) = 8500
