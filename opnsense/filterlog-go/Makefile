@@ -1,6 +1,6 @@
 PORTNAME=	opnsense-filterlog
 DISTVERSIONPREFIX=v
-DISTVERSION=	0.14.0
+DISTVERSION=	1.0.0
 CATEGORIES=	sysutils
 
 MAINTAINER=	me@allddd.onl
